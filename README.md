@@ -21,6 +21,22 @@ One folder per section:
 Handwriting on a slide becomes `img-001-annotated.webp`; the clean slide is next to it. Other handwriting becomes
 `ink-001.webp`. OneNote's handwriting recognition is added as text below, so it can be searched. It is often wrong.
 
+## Keep using your notebooks
+
+```sh
+python3 viewer/serve.py ~/Documents/"OneNote Export"
+```
+
+Opens the export at http://localhost:4180 as a notebook app: notebooks and pages on the left, search across notes,
+handwriting and text inside pictures (Cmd/Ctrl+K), an ink on/off button on annotated slides, and editing (Cmd/Ctrl+E)
+with autosave. You can add and rename pages, and paste or drop pictures into a page.
+
+- It needs only Python. The frontend is Preact without a build step; its libraries are in `viewer/static/vendor/`.
+- Edits go straight into the Markdown files, so other editors work alongside it. If a file was changed elsewhere,
+  the app refuses to overwrite it.
+- It listens on this computer only, and rejects requests from other websites.
+- There is no drawing with a pen, no deleting or reordering of pages, no version history and no sync. Keep a backup.
+
 ## Guarantees
 
 - The same input, options and Pillow version give byte-identical output (Pillow is pinned in the script).
