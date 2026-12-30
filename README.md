@@ -50,3 +50,8 @@ with autosave. You can add and rename pages, and paste or drop pictures into a p
 - Page layout is flattened from top to bottom; text colours, fonts and highlighting of typed text are dropped.
 - Handwriting drawn over typed text becomes a separate picture.
 - Text deleted in OneNote but still in the file is left out and counted in the report.
+
+## License
+
+[MIT](LICENSE). The viewer bundles Preact (MIT), htm (Apache 2.0) and marked (MIT); their licences are in
+`viewer/static/vendor/`. Not affiliated with Microsoft. OneNote and OneDrive are trademarks of Microsoft.
